@@ -1,0 +1,33 @@
+{
+  "levels": [
+    {
+      "name": "Stage 1 - Street",
+      "width": 3000,
+      "bgm": "bgm_main",
+      "enemies": [
+        {"x": 800, "hp": 50, "type": "grunt", "name": "Grunt"},
+        {"x": 1300, "hp": 50, "type": "grunt", "name": "Grunt"},
+        {"x": 2200, "hp": 150, "type": "midboss", "name": "MID BOSS"}
+      ]
+    },
+    {
+      "name": "Stage 2 - Factory",
+      "width": 3500,
+      "bgm": "bgm_main",
+      "enemies": [
+        {"x": 700, "hp": 60, "type": "grunt", "name": "Grunt"},
+        {"x": 1200, "hp": 60, "type": "grunt", "name": "Grunt"},
+        {"x": 1700, "hp": 60, "type": "grunt", "name": "Grunt"},
+        {"x": 2800, "hp": 180, "type": "midboss", "name": "MID BOSS"}
+      ]
+    },
+    {
+      "name": "Stage 3 - Throne",
+      "width": 2500,
+      "bgm": "bgm_boss",
+      "enemies": [
+        {"x": 1000, "hp": 300, "type": "boss", "name": "FINAL BOSS"}
+      ]
+    }
+  ]
+}
